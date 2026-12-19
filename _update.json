@@ -1,0 +1,1 @@
+{"code":25,"name":"3.12.1","url":"https://aka.doubaocdn.com/s/ecPmgtIa1U","sha256":"fb321f621dc859325167e57639c65377a44facac81e4d8fd5e9989f102a8dd2f","size":10874845,"notes":["更新检查与云库优先走 jsDelivr 镜像，不再依赖临时网盘","镜像失败自动回退到 filebin，两层兜底","更新弹窗支持多行说明"]}
